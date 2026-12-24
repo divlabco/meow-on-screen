@@ -8,15 +8,33 @@ Cats that live on your Windows desktop. They walk, nap, groom, pounce on your mo
 
 ![Cats of several colors cuddling, fighting in a cloud of dust, sitting in a box and leaping for a feather](cats.png)
 
-## Download
-
-**[Get the latest version](https://github.com/divlabco/meow-on-screen/releases/latest)** and choose the file `Meow-on-Screen-Setup-….exe`
+## Install on Windows
 
 For 64-bit Windows 10 and 11. It takes about 320 MB and does not need administrator rights.
 
-### If Windows says "Windows protected your PC"
+**Step 1: Download**
 
-This app does not have a Windows developer certificate yet, so Windows may warn you the first time you open the installer. If you downloaded it from this page, press **More info**, then **Run anyway**.
+1. Open the **[latest version](https://github.com/divlabco/meow-on-screen/releases/latest)**
+2. Scroll down to **Assets**
+3. Click `Meow-on-Screen-Setup-….exe` (you do not need the other files)
+
+If your browser says the file is not commonly downloaded, choose to **Keep** it. In Edge, that is in the **…** menu next to the file name.
+
+**Step 2: Install**
+
+1. Open the file you downloaded, usually in your **Downloads** folder
+2. If a blue window says **"Windows protected your PC"**, press **More info**, then **Run anyway**
+3. Wait a moment. It installs by itself, with nothing else to press
+
+Windows warns you because this app does not have a developer certificate yet. Only continue with a file you downloaded from this page.
+
+**Step 3: Meet your cat**
+
+1. When the installation is done, a cat walks onto your screen
+2. Shake the mouse quickly to call it
+3. Click the cat icon near the clock and choose **Settings** to add cats, name them and choose their coats. If you cannot see the icon, press the **^** arrow first
+
+Next time, open **Meow on Screen** from the desktop or the Start menu. To have the cats come whenever you turn on the computer, switch on **Start with Windows** in the settings.
 
 ## How to play
 
