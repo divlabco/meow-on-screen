@@ -21,13 +21,15 @@ This app does not have a Windows developer certificate yet, so Windows may warn 
 ## How to play
 
 - **Click a cat** to pet it, or **hold and drag** to carry it somewhere else
+- **Point at a cat** to see its name
 - **Do not overdo it.** Pet a cat too often, or wake it up, and it may hiss, slap and sulk
 - **Two cats fighting?** It is only for show, and they come out dizzy. Click the dust cloud to break it up
+- **They keep their own hours.** Lively in the morning and evening, sleepy after lunch, asleep at night. While you work they stay calm and near the sides of the screen, with a short playtime now and then
 - **Shake the mouse quickly** to call all your cats
 - **Click the cat icon near the clock** to open the menu. If you cannot see it, press the ^ arrow first
   - Toys: a ball (drag and throw it), a feather wand and a cardboard box
   - Hide the cats, open the settings, or quit
-- **Settings** let you have up to 5 cats, choose their coat, size and personality, keep them on one screen or all of them, and switch between English and Thai
+- **Settings** let you have up to 5 cats, name them, choose their coat, size and personality, keep them on one screen or all of them, and switch between English and Thai
 
 The cats step aside when you open a fullscreen app.
 
@@ -37,7 +39,7 @@ The app checks this page for new versions, downloads them, and installs them whe
 
 ## Privacy
 
-Your settings stay on your computer. The app collects no usage data and goes online only to check for and download new versions from GitHub.
+Your settings stay on your computer. The app checks how long ago you last used the mouse or keyboard, so the cats know when to stay calm. It never sees which keys you press. It collects no usage data and goes online only to check for and download new versions from GitHub.
 
 ## Uninstall
 
