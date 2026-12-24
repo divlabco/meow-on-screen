@@ -1,40 +1,44 @@
-# Cat on the Desk 🐈
+# Meow on Screen 🐈
 
-แมวที่มาวิ่งเล่นบนหน้าจอ Windows ของคุณ เดิน นอน เลียขน ไล่ตะครุบเมาส์ และเล่นกับแมวตัวอื่น โดยไม่บังการทำงาน
+**English** · [ไทย](README.th.md)
 
-![แมวหลายสีเล่นด้วยกัน นั่งในกล่อง และกระโดดคว้าขนนก](cats.png)
+Cats that live on your Windows desktop. They walk, nap, groom, pounce on your mouse and play with each other, without getting in the way of your work.
 
-## ดาวน์โหลด
+**Shake your mouse. They'll come.**
 
-**[ดาวน์โหลดรุ่นล่าสุด](https://github.com/divlabco/cat-on-the-desk/releases/latest)** แล้วเลือกไฟล์ `Cat-on-the-Desk-Setup-….exe`
+![Cats of several colors playing together, sitting in a box and leaping for a feather](cats.png)
 
-ใช้ได้กับ Windows 10 และ 11 แบบ 64 บิต ใช้พื้นที่ราว 320 MB และไม่ต้องมีสิทธิ์ผู้ดูแลระบบ
+## Download
 
-### ถ้า Windows ขึ้นว่า "Windows protected your PC"
+**[Get the latest version](https://github.com/divlabco/meow-on-screen/releases/latest)** and choose the file `Meow-on-Screen-Setup-….exe`
 
-โปรแกรมนี้ยังไม่มีใบรับรองผู้พัฒนา Windows จึงอาจเตือนตอนเปิดไฟล์ติดตั้งครั้งแรก ถ้าคุณดาวน์โหลดจากหน้านี้ ให้กด **More info** (ข้อมูลเพิ่มเติม) แล้วกด **Run anyway** (เรียกใช้ต่อไป)
+For 64-bit Windows 10 and 11. It takes about 320 MB and does not need administrator rights.
 
-## วิธีเล่น
+### If Windows says "Windows protected your PC"
 
-- **คลิกที่แมว** เพื่อลูบ หรือ **กดค้างแล้วลาก** เพื่ออุ้มไปที่อื่น
-- **เขย่าเมาส์ไปมาเร็ว ๆ** เพื่อเรียกแมวทุกตัวมาหา
-- **คลิกไอคอนแมวข้างนาฬิกา** เพื่อเปิดเมนู ถ้าไม่เห็นไอคอน ให้กดลูกศร ^ ก่อน
-  - ของเล่น: ลูกบอล (ลากแล้วโยนได้) ไม้ตกแมว และกล่องกระดาษ
-  - ซ่อนแมว ตั้งค่า และปิดโปรแกรม
-- **ตั้งค่า** เพื่อเพิ่มแมวได้ถึง 5 ตัว เลือกสี ขนาด นิสัย และเลือกว่าจะให้อยู่จอเดียวหรือทุกจอ
+This app does not have a Windows developer certificate yet, so Windows may warn you the first time you open the installer. If you downloaded it from this page, press **More info**, then **Run anyway**.
 
-แมวจะหลบไปเองเมื่อคุณเปิดโปรแกรมเต็มจอ
+## How to play
 
-## การอัปเดต
+- **Click a cat** to pet it, or **hold and drag** to carry it somewhere else
+- **Shake the mouse quickly** to call all your cats
+- **Click the cat icon near the clock** to open the menu. If you cannot see it, press the ^ arrow first
+  - Toys: a ball (drag and throw it), a feather wand and a cardboard box
+  - Hide the cats, open the settings, or quit
+- **Settings** let you have up to 5 cats, choose their coat, size and personality, keep them on one screen or all of them, and switch between English and Thai
 
-โปรแกรมเช็กรุ่นใหม่จากหน้านี้ ดาวน์โหลดให้ แล้วติดตั้งเมื่อคุณปิดโปรแกรม ปิดการอัปเดตอัตโนมัติได้ในหน้าตั้งค่า
+The cats step aside when you open a fullscreen app.
 
-## ความเป็นส่วนตัว
+## Updates
 
-ค่าที่ตั้งไว้อยู่ในเครื่องของคุณเท่านั้น โปรแกรมไม่เก็บข้อมูลการใช้งาน และติดต่ออินเทอร์เน็ตเฉพาะตอนเช็กและดาวน์โหลดรุ่นใหม่จาก GitHub
+The app checks this page for new versions, downloads them, and installs them when you quit. You can turn automatic updates off in the settings.
 
-## ถอนการติดตั้ง
+## Privacy
 
-ไปที่ Settings → Apps → Installed apps → **Cat on the Desk** → Uninstall
+Your settings stay on your computer. The app collects no usage data and goes online only to check for and download new versions from GitHub.
 
-พบปัญหา? แจ้งได้ที่ [Issues](https://github.com/divlabco/cat-on-the-desk/issues)
+## Uninstall
+
+Go to Settings → Apps → Installed apps → **Meow on Screen** → Uninstall
+
+Found a problem? Tell us in [Issues](https://github.com/divlabco/meow-on-screen/issues)
