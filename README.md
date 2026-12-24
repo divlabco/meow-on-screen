@@ -2,11 +2,11 @@
 
 **English** · [ไทย](README.th.md)
 
-Cats that live on your Windows desktop. They walk, nap, groom, pounce on your mouse and play with each other, without getting in the way of your work.
+Cats that live on your Windows desktop. They walk, nap, groom, pounce on your mouse, play together and now and then vanish into a cartoon fight cloud, without getting in the way of your work.
 
 **Shake your mouse. They'll come.**
 
-![Cats of several colors playing together, sitting in a box and leaping for a feather](cats.png)
+![Cats of several colors cuddling, fighting in a cloud of dust, sitting in a box and leaping for a feather](cats.png)
 
 ## Download
 
@@ -21,6 +21,8 @@ This app does not have a Windows developer certificate yet, so Windows may warn 
 ## How to play
 
 - **Click a cat** to pet it, or **hold and drag** to carry it somewhere else
+- **Do not overdo it.** Pet a cat too often, or wake it up, and it may hiss, slap and sulk
+- **Two cats fighting?** It is only for show, and they come out dizzy. Click the dust cloud to break it up
 - **Shake the mouse quickly** to call all your cats
 - **Click the cat icon near the clock** to open the menu. If you cannot see it, press the ^ arrow first
   - Toys: a ball (drag and throw it), a feather wand and a cardboard box
