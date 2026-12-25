@@ -1,66 +1,64 @@
 # Meow on Screen 🐈
 
-**English** · [ไทย](README.th.md)
+**ไทย** · [English](README.en.md)
 
-Cats that live on your Windows desktop. They walk, nap, groom, pounce on your mouse, play together and now and then vanish into a cartoon fight cloud, without getting in the way of your work.
+แมวที่มาวิ่งเล่นบนหน้าจอ Windows ของคุณ เดิน นอน เลียขน ไล่ตะครุบเมาส์ เล่นด้วยกัน และนาน ๆ ทีก็ตีกันจนฝุ่นตลบ โดยไม่บังการทำงาน
 
-**Shake your mouse. They'll come.**
+![แมวหลายสีคลอเคลียกัน ตีกันในก้อนฝุ่น นั่งในกล่อง และกระโดดคว้าขนนก](cats.png)
 
-![Cats of several colors cuddling, fighting in a cloud of dust, sitting in a box and leaping for a feather](cats.png)
+## ติดตั้งบน Windows
 
-## Install on Windows
+ใช้ได้กับ Windows 10 และ 11 แบบ 64 บิต ใช้พื้นที่ราว 320 MB และไม่ต้องมีสิทธิ์ผู้ดูแลระบบ
 
-For 64-bit Windows 10 and 11. It takes about 320 MB and does not need administrator rights.
+**ขั้นที่ 1: ดาวน์โหลด**
 
-**Step 1: Download**
+1. เปิด **[หน้ารุ่นล่าสุด](https://github.com/divlabco/meow-on-screen/releases/latest)**
+2. เลื่อนลงไปที่หัวข้อ **Assets**
+3. กดไฟล์ `Meow-on-Screen-Setup-….exe` (ไฟล์อื่นไม่ต้องโหลด)
 
-1. Open the **[latest version](https://github.com/divlabco/meow-on-screen/releases/latest)**
-2. Scroll down to **Assets**
-3. Click `Meow-on-Screen-Setup-….exe` (you do not need the other files)
+ถ้าเบราว์เซอร์เตือนว่าไฟล์นี้ไม่ค่อยมีคนดาวน์โหลด ให้เลือกเก็บไฟล์ไว้ (**Keep**) ใน Edge ปุ่มนี้อยู่ในเมนู **…** ข้างชื่อไฟล์
 
-If your browser says the file is not commonly downloaded, choose to **Keep** it. In Edge, that is in the **…** menu next to the file name.
+**ขั้นที่ 2: ติดตั้ง**
 
-**Step 2: Install**
+1. เปิดไฟล์ที่โหลดมา ปกติอยู่ในโฟลเดอร์ **Downloads**
+2. ถ้าขึ้นหน้าต่างสีน้ำเงิน **"Windows protected your PC"** ให้กด **More info** (ข้อมูลเพิ่มเติม) แล้วกด **Run anyway** (เรียกใช้ต่อไป)
+3. รอสักครู่ โปรแกรมติดตั้งเองโดยไม่ต้องกดอะไรเพิ่ม
 
-1. Open the file you downloaded, usually in your **Downloads** folder
-2. If a blue window says **"Windows protected your PC"**, press **More info**, then **Run anyway**
-3. Wait a moment. It installs by itself, with nothing else to press
+Windows เตือนเพราะโปรแกรมนี้ยังไม่มีใบรับรองผู้พัฒนา ให้กดผ่านเฉพาะไฟล์ที่โหลดจากหน้านี้
 
-Windows warns you because this app does not have a developer certificate yet. Only continue with a file you downloaded from this page.
+**ขั้นที่ 3: เจอแมว**
 
-**Step 3: Meet your cat**
+1. ติดตั้งเสร็จแล้วแมวจะออกมาเดินบนจอเอง
+2. เขย่าเมาส์ไปมาเร็ว ๆ เพื่อเรียกแมวมาหา
+3. กดไอคอนแมวข้างนาฬิกา แล้วเลือก **ตั้งค่า** เพื่อเพิ่มแมว ตั้งชื่อ และเลือกสี ถ้าไม่เห็นไอคอน ให้กดลูกศร **^** ก่อน
 
-1. When the installation is done, a cat walks onto your screen
-2. Shake the mouse quickly to call it
-3. Click the cat icon near the clock and choose **Settings** to add cats, name them and choose their coats. If you cannot see the icon, press the **^** arrow first
+ครั้งต่อไปเปิดได้จากไอคอน **Meow on Screen** บนเดสก์ท็อปหรือในเมนู Start ถ้าอยากให้แมวมาเองทุกครั้งที่เปิดเครื่อง ให้เปิด **เปิดพร้อมเครื่อง** ในหน้าตั้งค่า
 
-Next time, open **Meow on Screen** from the desktop or the Start menu. To have the cats come whenever you turn on the computer, switch on **Start with Windows** in the settings.
+## วิธีเล่น
 
-## How to play
+- **คลิกที่แมว** เพื่อลูบ หรือ **กดค้างแล้วลาก** เพื่ออุ้มไปที่อื่น
+- **ชี้เมาส์ที่แมว** เพื่อดูชื่อ
+- **อย่าลูบถี่เกินไป** ถ้าโดนกวนมาก ๆ หรือถูกปลุก แมวอาจขู่ ตบ แล้วเชิดใส่
+- **แมวตีกัน** เป็นแค่มุกตลก ฝุ่นจางแล้วก็นั่งมึนทั้งคู่ คลิกก้อนฝุ่นเพื่อจับแยกได้
+- **แมวมีกิจวัตรของตัวเอง** เช้ากับเย็นซน บ่ายง่วง ดึกหลับ ตอนคุณทำงานจะอยู่เงียบ ๆ ริมจอ และลุกมาวิ่งเล่นสั้น ๆ เป็นพัก ๆ
+- **เขย่าเมาส์ไปมาเร็ว ๆ** เพื่อเรียกแมวทุกตัวมาหา
+- **คลิกไอคอนแมวข้างนาฬิกา** เพื่อเปิดเมนู ถ้าไม่เห็นไอคอน ให้กดลูกศร ^ ก่อน
+  - ของเล่น: ลูกบอล (ลากแล้วโยนได้) ไม้ตกแมว และกล่องกระดาษ
+  - ซ่อนแมว ตั้งค่า และปิดโปรแกรม
+- **ตั้งค่า** เพื่อเพิ่มแมวได้ถึง 5 ตัว ตั้งชื่อ เลือกสี ขนาด นิสัย เลือกว่าจะให้อยู่จอเดียวหรือทุกจอ และเปลี่ยนภาษาไทย/อังกฤษ
 
-- **Click a cat** to pet it, or **hold and drag** to carry it somewhere else
-- **Point at a cat** to see its name
-- **Do not overdo it.** Pet a cat too often, or wake it up, and it may hiss, slap and sulk
-- **Two cats fighting?** It is only for show, and they come out dizzy. Click the dust cloud to break it up
-- **They keep their own hours.** Lively in the morning and evening, sleepy after lunch, asleep at night. While you work they stay calm and near the sides of the screen, with a short playtime now and then
-- **Shake the mouse quickly** to call all your cats
-- **Click the cat icon near the clock** to open the menu. If you cannot see it, press the ^ arrow first
-  - Toys: a ball (drag and throw it), a feather wand and a cardboard box
-  - Hide the cats, open the settings, or quit
-- **Settings** let you have up to 5 cats, name them, choose their coat, size and personality, keep them on one screen or all of them, and switch between English and Thai
+แมวจะหลบไปเองเมื่อคุณเปิดโปรแกรมเต็มจอ
 
-The cats step aside when you open a fullscreen app.
+## การอัปเดต
 
-## Updates
+โปรแกรมเช็กรุ่นใหม่จากหน้านี้ ดาวน์โหลดให้ แล้วติดตั้งเมื่อคุณปิดโปรแกรม ปิดการอัปเดตอัตโนมัติได้ในหน้าตั้งค่า
 
-The app checks this page for new versions, downloads them, and installs them when you quit. You can turn automatic updates off in the settings.
+## ความเป็นส่วนตัว
 
-## Privacy
+ค่าที่ตั้งไว้อยู่ในเครื่องของคุณเท่านั้น โปรแกรมดูว่าคุณใช้เมาส์หรือคีย์บอร์ดล่าสุดเมื่อไร แมวจะได้รู้ว่าควรอยู่เงียบ ๆ ตอนไหน แต่ไม่รู้ว่าคุณกดปุ่มอะไร โปรแกรมไม่เก็บข้อมูลการใช้งาน และติดต่ออินเทอร์เน็ตเฉพาะตอนเช็กและดาวน์โหลดรุ่นใหม่จาก GitHub
 
-Your settings stay on your computer. The app checks how long ago you last used the mouse or keyboard, so the cats know when to stay calm. It never sees which keys you press. It collects no usage data and goes online only to check for and download new versions from GitHub.
+## ถอนการติดตั้ง
 
-## Uninstall
+ไปที่ Settings → Apps → Installed apps → **Meow on Screen** → Uninstall
 
-Go to Settings → Apps → Installed apps → **Meow on Screen** → Uninstall
-
-Found a problem? Tell us in [Issues](https://github.com/divlabco/meow-on-screen/issues)
+พบปัญหา? แจ้งได้ที่ [Issues](https://github.com/divlabco/meow-on-screen/issues)
